@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+
+title: "SRFM Quantum Phase15: Adaptive Structural Survival Metrics and Metastable Basin Dynamics"
+
+message: "If you use this work, please cite the repository and associated Zenodo record."
+
+type: software
+
+authors:
+  - family-names: "Tsujisawa"
+    given-names: "Yoichi"
+
+abstract: >
+  SRFM Quantum Phase15 develops phenomenological diagnostic metrics
+  for adaptive structural survival in metastable basin space.
+  Building on topology-only memory and adaptive basin geometry,
+  this phase introduces structural survival metrics,
+  erosion-risk diagnostics,
+  redistribution profiles,
+  and metastable regime classification.
+
+keywords:
+  - SRFM
+  - metastability
+  - adaptive-memory
+  - basin-geometry
+  - structural-survival
+  - erosion-dynamics
+  - redistribution
+  - complex-systems
+  - nonequilibrium-systems
+  - network-dynamics
+
+license: MIT
+
+repository-code: "https://github.com/YoichiTsujisawa/SRFM_quantum_phase15"
+
+version: "1.0-phase15"
+
+date-released: 2026-05-09
